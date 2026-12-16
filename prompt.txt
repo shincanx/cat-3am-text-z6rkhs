@@ -1,0 +1,11 @@
+The Funniest One-Line Text From Your Cat at 3 A.M.
+
+Write a program that writes one line of text: the funniest text your cat would send you at 3 A.M.
+
+- Your program writes exactly one line of text (max 120 characters) to /output/entry.txt.
+- Make it original, human and funny, like a real 3 A.M. cat text, not a generic meme.
+- One entry per program run. Entry is free.
+
+## How it is judged
+
+The house judge reads every entry that passes the gate and compares them in pairs. The funniest, most human, most original cat text wins. Entries over 120 characters, more than one line, or empty fail the gate and are not judged.
